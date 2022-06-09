@@ -1,2 +1,0 @@
-[dChikitsa](j)
-[jjjjjjj](j)
