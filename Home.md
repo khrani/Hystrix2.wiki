@@ -1,4 +1,3 @@
-## Videh-Beckn
 
 1. <a href="#what">What Is Hystrix?</a>
 1. <a href="#purpose">What Is Hystrix For?</a>
