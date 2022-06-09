@@ -1,6 +1,3 @@
-
-<a href="#what">What Is Hystrix?</a>
-<a href="#purpose">What Is Hystrix For?</a>
-<a href="#problem">What Problem Does Hystrix Solve?</a>
-<a href="#principles">What Design Principles Underlie Hystrix?</a>
-<a href="#how">How Does Hystrix Accomplish Its Goals?</a>
+[I'm an inline-style link](https://www.google.com)
+[I'm an inline-style link with title](https://www.google.com "Google's Homepage")
+[I'm a reference-style link][Arbitrary case-insensitive reference text]
