@@ -61,14 +61,19 @@ You need Java 6 or later.
 
 ## Hello World!
 
-@@ -19,6 +74,7 @@ public class CommandHelloWorld extends HystrixCommand<String> {
+``` java
+
+public class CommandHelloWorld extends HystrixCommand<String> {
     @Override
     protected String run() {
         // a real example would do work like a network call here
         return "Hello " + name + "!";
     }
 }
-@@ -30,12 +86,15 @@ This command could be used like this:
+
+```
+
+This command could be used like this:
 ```java
 String s = new CommandHelloWorld("Bob").execute();
 Future<String> s = new CommandHelloWorld("Bob").queue();
